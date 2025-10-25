@@ -1,0 +1,14 @@
+apiVersion: v1
+entries:
+  studentapp:
+  - apiVersion: v2
+    appVersion: 1.16.1
+    created: "2025-10-25T19:27:49.8871476+05:30"
+    description: A Helm chart for Kubernetes
+    digest: e1368c20b50d0f2bd0b9461eb65ed5776c466f77ee5a2a6647631e0ccd1466fb
+    name: studentapp
+    type: application
+    urls:
+    - studentapp-0.1.1.tgz
+    version: 0.1.1
+generated: "2025-10-25T19:27:49.8850049+05:30"
